@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>おみくじさいと2027</title>
+
+  <!-- 外部CSS -->
+  <link rel="stylesheet" href="F:\おみくじさいと\2027 あけおめサイト\style2027.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Darumadrop+One&family=Yuji+Syuku&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sawarabi+Gothic&family=Sawarabi+Mincho&family=Yuji+Syuku&family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <a class="mark" href="index2027.html">🐑</a>
+        <a class="site-title" href="index2027.html">おみくじさいと2027</a>
+      </div>
+
+      <nav>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navPanel" aria-label="メニューを開く">
+          <span class="menu-icon"></span>
+        </button>
+        <div class="nav-panel" id="navPanel" role="menu">
+          <a href="index2027.html" role="menuitem">ホーム</a>
+          <a href="kuji2027.html" role="menuitem">おみくじをひく</a>
+          <a href="index2027.html#contents_id" role="menuitem">コンテンツ</a>
+          <a href="index2027.html#contact" role="menuitem">SNS</a>
+        </div>
+      </nav>
+    </header>
+<br>
+    <main>
+
+        <section aria-labelledby="kuji6">
+            <div class="card">
+                <div class="Kuji_s_title">第六番</div>
+                <div  class="Kuji_title">凶</div>
+
+                <hr class="hr1"><br>
+
+                <div class="s_title">🌟全体運</div><br>
+                <div class="meta">
+                    今までのルーティンや環境が<br>壊れてしまう可能性があります。<br>
+                    取り乱しすぎず、<br>すぐに切り替えたり<br>新しい手を打っていくことが<br>良い方向に行くカギです。
+
+                </div>
+                <br><hr class="hr1"><br>
+
+                <div class="s_title">💰金運</div><br>
+                <div class="meta">
+                    経験や学びにお金を使ってみましょう。
+
+                </div>
+                <br><hr class="hr1"><br>
+
+                <div class="s_title">📝仕事/勉強運</div><br>
+                <div class="meta">
+                    頑張ってきたのに<br>うまくいかなかったという経験を<br>する可能性があります。
+                    つらくなる時もあるかもしれませんが<br>周りの同じ状況になった仲間に<br>思いやりを持つことだけは<br>忘れないようにしましょう。
+
+                </div>
+                <br><hr class="hr1"><br>                
+
+                <div class="s_title">💘恋愛/対人運</div><br>
+                <div class="meta">
+                    人に不満をぶつけそうになったら<br>まずは深呼吸。<br>お茶やコーヒーなどを一杯飲んで<br>落ち着きましょう。
+
+                    
+                </div>
+                <br><hr class="hr1"><br>
+
+                <div class="s_title">🧺ラッキーアイテム</div><br>
+                <div class="meta">
+                    お風呂、お風呂グッズ
+                    
+                </div>
+                <br><hr class="hr1"><br>
+
+                <div class="s_title">🖌️ラッキーカラー</div><br>
+                <div class="meta">
+                    白　<span style="color: #ffffff;">●</span>
+                    
+                </div>
+                <br><hr class="hr1"><br>
+                <br>
+                <a href="index2027.html" class="modal-ok">ホームに戻る</a><br><br>
+                <a href="kuji2027.html" class="meta">くじを引き直す</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+      OMIKUJI-SITE&ensp;2027
+    </footer>
+  </div>
+
+  <script>
+    const btn = document.getElementById('menuBtn');
+    const panel = document.getElementById('navPanel');
+
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      panel.style.display = expanded ? 'none' : 'block';
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!panel.contains(e.target) && !btn.contains(e.target)) {
+        panel.style.display = 'none';
+        btn.setAttribute('aria-expanded', 'false');}
+      });
+  </script>
+  
+
+</body>
+</html>

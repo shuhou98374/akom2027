@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>おみくじさいと2027</title>
+
+  <!-- 外部CSS -->
+  <link rel="stylesheet" href="F:\おみくじさいと\2027 あけおめサイト\style2027.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Darumadrop+One&family=Yuji+Syuku&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sawarabi+Gothic&family=Sawarabi+Mincho&family=Yuji+Syuku&family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <a class="mark" href="index2027.html">🐑</a>
+        <a class="site-title" href="index2027.html">おみくじさいと2027</a>
+      </div>
+
+      <nav>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navPanel" aria-label="メニューを開く">
+          <span class="menu-icon"></span>
+        </button>
+        <div class="nav-panel" id="navPanel" role="menu">
+          <a href="index2027.html" role="menuitem">ホーム</a>
+          <a href="kuji2027.html" role="menuitem">おみくじをひく</a>
+          <a href="index2027.html#contents_id" role="menuitem">コンテンツ</a>
+          <a href="index2027.html#contact" role="menuitem">SNS</a>
+        </div>
+      </nav>
+    </header>
+<br>
+    <main>
+
+        <section aria-labelledby="kuji4">
+            <div class="card">
+                <div class="Kuji_s_title">第四番</div>
+                <div  class="Kuji_title">小吉</div>
+
+                <hr class="hr1"><br>
+
+                <div class="s_title">🌟全体運</div><br>
+                <div class="meta">
+                    自身が「悪い」と感じているもの、<br>例えば自身の不摂生、<br>もしくは周りの環境や人から離れられそう！
+
+                </div>
+                <br><hr class="hr1"><br>
+
+                <div class="s_title">💰金運</div><br>
+                <div class="meta">
+                    何か大きな決定ごとをするときは<br>年上の人やお金に詳しい人に<br>相談してみましょう。
+
+                </div>
+                <br><hr class="hr1"><br>
+
+                <div class="s_title">📝仕事/勉強運</div><br>
+                <div class="meta">
+                    ちょっとくらいならいいかなと<br>気を抜かないようにしましょう。
+
+                </div>
+                <br><hr class="hr1"><br>                
+
+                <div class="s_title">💘恋愛/対人運</div><br>
+                <div class="meta">
+                    相手は思い通りになる、<br>もしくは思い通りにしたいと思ってしまう<br>可能性があります。<br>そんな時は自分は自分、他人は他人、と<br>いったん冷静になりましょう。
+
+                    
+                </div>
+                <br><hr class="hr1"><br>
+
+                <div class="s_title">🧺ラッキーアイテム</div><br>
+                <div class="meta">
+                    ガムテープ、マスキングテープ
+                    
+                </div>
+                <br><hr class="hr1"><br>
+
+                <div class="s_title">🖌️ラッキーカラー</div><br>
+                <div class="meta">
+                    黄色　<span style="color: #FFFF00;">●</span>
+                    
+                </div>
+                <br><hr class="hr1"><br>
+                <br>
+                <a href="index2027.html" class="modal-ok">ホームに戻る</a><br><br>
+                <a href="kuji2027.html" class="meta">くじを引き直す</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+      OMIKUJI-SITE&ensp;2027
+    </footer>
+  </div>
+
+  <script>
+    const btn = document.getElementById('menuBtn');
+    const panel = document.getElementById('navPanel');
+
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      panel.style.display = expanded ? 'none' : 'block';
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!panel.contains(e.target) && !btn.contains(e.target)) {
+        panel.style.display = 'none';
+        btn.setAttribute('aria-expanded', 'false');}
+      });
+  </script>
+  
+
+</body>
+</html>
